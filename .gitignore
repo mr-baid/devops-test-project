@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Docker
+*.tar
+
+# Kubernetes
+*.log
+
+# Ansible
+*.retry
+
+# OS
+.DS_Store
